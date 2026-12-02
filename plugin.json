@@ -1,0 +1,12 @@
+{
+  "name": "duo",
+  "displayName": "Duo (Gemini × Codex)",
+  "version": "0.1.0",
+  "description": "Standalone Gemini × OpenAI Codex orchestration plugin for Antigravity: built-in zero-dependency Codex MCP server plus /duo automatic routing and balanced cross-model review.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Review this system architecture with Gemini drafting and Codex critiquing",
+    "Split this multi-file feature and tests across Codex workers, then verify the diff",
+    "Draft a deep technical article and run an adversarial engineer review before polishing"
+  ]
+}

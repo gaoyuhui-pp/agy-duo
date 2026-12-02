@@ -1,0 +1,13 @@
+{
+  "name": "agy-duo",
+  "version": "0.1.0",
+  "description": "Standalone Gemini × OpenAI Codex orchestration plugin for Antigravity with built-in zero-dependency Codex MCP server and /duo cross-model review.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
